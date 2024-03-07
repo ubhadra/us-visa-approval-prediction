@@ -10,6 +10,7 @@ imblearn
 xgboost
 catboost
 pymongo
+certifi
 from_root
 evidently==0.2.8
 dill
