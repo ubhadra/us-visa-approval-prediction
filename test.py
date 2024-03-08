@@ -1,3 +1,6 @@
-from us_visa.constants import DATABASE_NAME
+from us_visa.pipeline.training_pipeline import TrainPipeline
 
-print(DATABASE_NAME)
+
+pipeline = TrainPipeline()
+
+pipeline.run_pipeline()
