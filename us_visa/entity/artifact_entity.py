@@ -3,8 +3,8 @@ from dataclasses import dataclass
 
 @dataclass
 class DataIngestionArtifact:
-    trained_file_path:str
-    test_file_path:str
+    trained_file_path:str 
+    test_file_path:str 
 
 
 
@@ -50,3 +50,11 @@ class ModelEvaluationArtifact:
 class ModelPusherArtifact:
     bucket_name:str
     s3_model_path:str
+
+
+
+
+
+
+
+ 
